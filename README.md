@@ -1,6 +1,6 @@
-# Title
+# Step 2: Filtering
 
-Description
+This module implements filtering of scRNA-seq datasets.
 
 **Generated with [OmniBenchmark](https://omnibenchmark.org) v0.4.0.post19+g9df617e9c.d20260402**
 
